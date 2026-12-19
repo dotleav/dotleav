@@ -15,7 +15,7 @@ I have zero formal IT background and no plans to turn any of this into a busines
 5. Something resembling a working tool comes out the other side.
 6. After 400 commits of doing this, I finally learned `git init`, `git add .`, `git commit -m "Claude did stuff"`, and `git push` like they were Harry Potter spells (still had no idea what merge or pull requests were).
 7. I did not even know VS Code had a preview feature, so the first 300 commits were mostly just spam-commits to check if anything worked.
-8. Oh, and I do not even have Claude Code. Everything was made with regular web Claude and Gemini, constantly asking for a `.patch` file so I could run `git apply` (less often now after installing desktop Gemini).
+8. Oh, and I do not even have Claude Code. Everything was made with regular web Claude (free plan) and Gemini (I have a plus account at least), constantly asking for a `.patch` file so I could run `git apply` (less often now after installing desktop Gemini).
 
 ---
 
