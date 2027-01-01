@@ -47,4 +47,4 @@ I have zero formal IT background and no plans to turn any of this into a busines
 
 ### Evidence of Pushing to Main (My beautiful spam-commits)
 
-![dotleav's GitHub stats](https://github-readme-stats.vercel.app/api?username=dotleav&show_icons=true&theme=default&hide_border=true)
+<img src="./github-metrics.svg" alt="dotleav's GitHub stats" width="500" />
