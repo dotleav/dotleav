@@ -12,8 +12,6 @@ jobs:
   update-stats:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate stats card
-        uses: anuraghazra/github-readme-stats@master
       - name: Checkout repo
         uses: actions/checkout@v4
       - name: Update README stats SVG
